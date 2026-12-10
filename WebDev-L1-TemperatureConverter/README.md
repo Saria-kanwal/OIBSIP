@@ -6,8 +6,14 @@ Intern: Saria Kanwal | Oasis Infobyte Internship Program (OIBSIP)
 ## Features
 - Numeric input with validation and error message
 - Unit selector (Celsius, Fahrenheit, Kelvin)
+- Convert button that calculates on click
 - Shows all three units at once
 - Absolute zero check with a friendly message
+
+## Formulas Used
+- C to F: (C x 9/5) + 32
+- F to C: (F - 32) x 5/9
+- C to K: C + 273.15
 
 ## Files
 `index.html` (structure), `style.css` (design), `script.js` (logic)
@@ -19,4 +25,9 @@ Download the folder (keep all files together) and open `index.html` in any brows
 HTML5, CSS3, JavaScript (vanilla)
 
 ## Screenshots
-Add your screenshots here (desktop and mobile view).
+![Desktop view](desktop.png)
+![Mobile view](mobile.png)
+![Absolute zero message](error.png)
+
+## Author
+Saria Kanwal - [GitHub](https://github.com/Saria-kanwal) | [LinkedIn](https://www.linkedin.com/in/saria-kanwal-8a504342a)
