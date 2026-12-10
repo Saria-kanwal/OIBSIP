@@ -1,10 +1,6 @@
 # Leafnest Landing Page
 
-Task: Web Development & Design, Level 1, Task 1
-Intern: Saria Kanwal | Oasis Infobyte Internship Program (OIBSIP)
-
-## Files
-`index.html`, `style.css`, `images/` (original SVG plant illustrations drawn for this project)
+A responsive landing page for a fictional houseplant shop, built for the Oasis Infobyte Web Development internship (Level 1, Task 1).
 
 ## Features
 - Sticky navigation bar with 4 links
@@ -14,13 +10,17 @@ Intern: Saria Kanwal | Oasis Infobyte Internship Program (OIBSIP)
 - Consistent colour palette and responsive layout (Flexbox and Grid)
 
 ## Files
-`index.html` (structure), `style.css` (design)
+`index.html` (structure), `style.css` (design), `images/` (plant photos)
 
-## How to run
-Download the folder (keep all files together) and open `index.html` in any browser. No installation needed.
-
-## Tech stack
+## Tech Stack
 HTML5, CSS3
 
+## How to Run
+Download the folder (keep all files together) and open `index.html` in any browser. No installation needed.
+
 ## Screenshots
-Add your screenshots here (desktop and mobile view).
+![Desktop view](desktop.png)
+![Mobile view](mobile.png)
+
+## Author
+Saria Kanwal - [GitHub](https://github.com/Saria-kanwal) | [LinkedIn](https://www.linkedin.com/in/saria-kanwal-8a504342a)sss
