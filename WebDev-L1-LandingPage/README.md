@@ -23,4 +23,4 @@ Download the folder (keep all files together) and open `index.html` in any brows
 ![Mobile view](mobile.png)
 
 ## Author
-Saria Kanwal - [GitHub](https://github.com/Saria-kanwal) | [LinkedIn](https://www.linkedin.com/in/saria-kanwal-8a504342a)sss
+Saria Kanwal - [GitHub](https://github.com/Saria-kanwal) | [LinkedIn](https://www.linkedin.com/in/saria-kanwal-8a504342a)
