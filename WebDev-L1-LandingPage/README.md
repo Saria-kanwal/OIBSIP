@@ -19,8 +19,14 @@ HTML5, CSS3
 Download the folder (keep all files together) and open `index.html` in any browser. No installation needed.
 
 ## Screenshots
+
+**Desktop**
+
 ![Desktop view](desktop.png)
-![Mobile view](mobile.png)
+
+**Mobile**
+
+<img src="mobile.png" alt="Mobile view" width="300">
 
 ## Author
 Saria Kanwal - [GitHub](https://github.com/Saria-kanwal) | [LinkedIn](https://www.linkedin.com/in/saria-kanwal-8a504342a)
