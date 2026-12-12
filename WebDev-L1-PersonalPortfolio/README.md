@@ -26,8 +26,14 @@ Download the folder (keep all files together) and open `index.html` in any brows
 HTML5, CSS3 (with a small JavaScript snippet for the Copy button)
 
 ## Screenshots
+
+**Desktop**
+
 ![Desktop view](desktop.png)
-![Mobile view](mobile.png)
+
+**Mobile**
+
+<img src="mobile.png" alt="Mobile view" width="300">
 
 ## Credits
 Avatar generated with AI.
