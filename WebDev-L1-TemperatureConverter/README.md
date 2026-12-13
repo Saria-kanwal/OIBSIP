@@ -14,6 +14,7 @@ Intern: Saria Kanwal | Oasis Infobyte Internship Program (OIBSIP)
 - C to F: (C x 9/5) + 32
 - F to C: (F - 32) x 5/9
 - C to K: C + 273.15
+- K to C: K - 273.15
 
 ## Files
 `index.html` (structure), `style.css` (design), `script.js` (logic)
@@ -25,8 +26,17 @@ Download the folder (keep all files together) and open `index.html` in any brows
 HTML5, CSS3, JavaScript (vanilla)
 
 ## Screenshots
+
+### Desktop view
+
 ![Desktop view](desktop.png)
-![Mobile view](mobile.png)
+
+### Mobile view
+
+<img src="mobile.png" alt="Mobile view" width="300">
+
+### Absolute zero message
+
 ![Absolute zero message](error.png)
 
 ## Author
